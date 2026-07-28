@@ -165,25 +165,26 @@ main {
   flex-direction: column;
   justify-content: space-between;
   align-items: center;
-  padding-top: var(--header-height);
   overflow: hidden;
 }
 
 .hero__inner {
+  position: relative;
+  z-index: 2;
   display: flex;
   flex-direction: column;
   align-items: center;
-  justify-content: flex-start;
+  justify-content: center;
   width: 100%;
   height: 100%;
   text-align: center;
-  padding-block: var(--space-8);
+  padding-top: var(--header-height);
+  padding-bottom: var(--space-8);
 }
 
 .hero__content {
   max-width: 60ch;
   z-index: 2;
-  margin-bottom: var(--space-6);
 }
 
 .hero__eyebrow {
@@ -204,7 +205,7 @@ main {
   line-height: var(--line-height-tight);
   color: var(--color-text);
   margin-bottom: var(--space-5);
-  text-shadow: 0 2px 20px rgba(0, 0, 0, 0.6);
+  text-shadow: 0 2px 30px rgba(0, 0, 0, 0.9), 0 1px 5px rgba(0, 0, 0, 0.8);
 }
 
 .hero__subtitle {
@@ -214,6 +215,7 @@ main {
   margin-bottom: var(--space-6);
   max-width: 50ch;
   margin-inline: auto;
+  text-shadow: 0 1px 10px rgba(0, 0, 0, 0.9);
 }
 
 .hero__actions {
@@ -224,32 +226,31 @@ main {
 }
 
 .hero__media {
-  position: relative;
-  flex: 1;
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 1;
   display: flex;
   align-items: center;
   justify-content: center;
-  width: 100%;
-  z-index: 1;
 }
 
 .hero__frame-container {
   position: relative;
   width: 100%;
   height: 100%;
-  max-width: 100%;
-  max-height: 85vh;
   display: flex;
   align-items: center;
   justify-content: center;
+  background-color: var(--color-bg);
 }
 
 .hero__frame {
   width: 100%;
   height: 100%;
-  max-width: 100%;
-  max-height: 100%;
   object-fit: contain;
+  transform: scale(1.05);
   filter: drop-shadow(0 20px 40px rgba(0, 0, 0, 0.5));
 }
 
@@ -294,11 +295,6 @@ main {
     justify-content: center;
   }
 
-  .hero__frame-container {
-    max-width: 85vw;
-    max-height: 80vh;
-  }
-
   .hero__scroll-track {
     width: 200px;
   }
@@ -306,7 +302,7 @@ main {
 
 @media (min-width: 1200px) {
   .hero__frame-container {
-    max-width: 75vw;
+    max-width: none;
   }
 }
 
@@ -634,4 +630,40 @@ main {
 .footer__copyright {
   font-size: var(--text-sm);
   color: var(--color-text-muted);
+}
+
+/* ---------- Mobile hero adjustments ---------- */
+@media (max-width: 767px) {
+  .hero__title {
+    font-size: clamp(1.75rem, 7vw, 2.5rem);
+  }
+
+  .hero__subtitle {
+    font-size: var(--text-base);
+    max-width: 40ch;
+  }
+
+  .hero__content {
+    padding-inline: var(--space-4);
+  }
+
+  .hero__frame {
+    transform: scale(1.08);
+  }
+
+  .hero__scroll-indicator {
+    bottom: var(--space-6);
+  }
+
+  .section {
+    padding-block: var(--space-16);
+  }
+
+  .section__header {
+    margin-bottom: var(--space-8);
+  }
+
+  .site-header {
+    backdrop-filter: blur(6px);
+  }
 }
