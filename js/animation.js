@@ -74,9 +74,6 @@ export function initMobileMenu() {
 export function initHeroEntrance() {
   const animatedElements = [
     document.querySelector('.logo'),
-    document.getElementById('hero-title'),
-    document.getElementById('hero-subtitle'),
-    document.getElementById('hero-actions'),
     document.getElementById('hero-media')
   ];
 
@@ -189,6 +186,11 @@ export function initFrameSequence() {
 
     if (scrollProgress) {
       scrollProgress.style.width = `${progress * 100}%`;
+    }
+
+    const heroContent = document.querySelector('.hero__content');
+    if (heroContent) {
+      heroContent.classList.toggle('is-visible', progress > 0.05);
     }
   }, 50);
 
