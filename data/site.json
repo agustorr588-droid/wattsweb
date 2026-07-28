@@ -1,0 +1,67 @@
+{
+  "title": "Watts Naranja - El sabor que te refresca",
+  "description": "Descubre Watts Naranja, la bebida refrescante de Watt's S.A. con el auténtico sabor chileno. Conoce nuestra historia, beneficios y encuentra tu Watts favorito.",
+  "keywords": "Watts, Naranja, jugo, bebida refrescante, Chile, Watt's S.A., sabor natural",
+  "lang": "es",
+  "canonical": "https://wattsweb.github.io",
+  "ogImage": "framer/Orange_juice_bottle_spinning_spl…_202607272336_000.jpg",
+  "nav": [
+    { "label": "Inicio", "href": "#hero" },
+    { "label": "Sobre Watts", "href": "#about" },
+    { "label": "Producto", "href": "#product" },
+    { "label": "Beneficios", "href": "#benefits" },
+    { "label": "Galería", "href": "#gallery" },
+    { "label": "Contacto", "href": "#contact" }
+  ],
+  "headerCta": {
+    "label": "Conoce más",
+    "href": "#about"
+  },
+  "cta": {
+    "title": "Encuentra Watts Naranja en tu tienda favorita",
+    "text": "Descubre dónde comprar Watts Naranja y mantente en contacto con nosotros para conocer más sobre nuestros productos.",
+    "actions": [
+      { "label": "Contáctanos", "href": "#contact", "variant": "light" },
+      { "label": "Síguenos", "href": "#contact", "variant": "secondary-light" }
+    ]
+  },
+  "logo": {
+    "src": "",
+    "alt": "Logo de Watt's",
+    "width": 140,
+    "height": 48
+  },
+  "footer": {
+    "tagline": "Watt's S.A., sabor y calidad que acompañan a las familias chilenas desde 1941.",
+    "contactHeading": "Contacto",
+    "socialHeading": "Síguenos",
+    "copyright": "© {year} Watt's S.A. Todos los derechos reservados."
+  },
+  "contact": {
+    "address": "Avenida Presidente Jorge Alessandri 10.501, San Bernardo, Santiago, Chile",
+    "phone": "+56 2 2441 4000",
+    "phoneHref": "tel:+56224414000"
+  },
+  "social": [
+    {
+      "name": "Facebook",
+      "href": "https://www.facebook.com/WattsChile",
+      "icon": "facebook"
+    },
+    {
+      "name": "Instagram",
+      "href": "https://www.instagram.com/wattschile",
+      "icon": "instagram"
+    },
+    {
+      "name": "LinkedIn",
+      "href": "https://www.linkedin.com/company/watt's-s.a.",
+      "icon": "linkedin"
+    },
+    {
+      "name": "YouTube",
+      "href": "https://www.youtube.com/user/WattsChile",
+      "icon": "youtube"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "eyebrow": "Por qué elegirlo",
+  "title": "Beneficios de Watts Naranja",
+  "items": [
+    {
+      "icon": "sun",
+      "title": "Frescura garantizada",
+      "description": "Un sabor cítrico y refrescante que acompaña tus momentos más especiales."
+    },
+    {
+      "icon": "heart",
+      "title": "Sabor natural",
+      "description": "Elaborado pensando en la autenticidad del sabor a naranja que disfruta toda la familia."
+    },
+    {
+      "icon": "award",
+      "title": "Tradición chilena",
+      "description": "Respaldado por la historia y calidad de Watt's S.A., marca de confianza desde 1941."
+    },
+    {
+      "icon": "leaf",
+      "title": "Materias primas seleccionadas",
+      "description": "Compromiso con ingredientes de calidad y procesos que cuidan el producto final."
+    }
+  ]
+}

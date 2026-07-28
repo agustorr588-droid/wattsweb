@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="">
+  <meta name="keywords" content="">
+  <meta name="robots" content="index, follow">
+  <meta property="og:title" content="">
+  <meta property="og:description" content="">
+  <meta property="og:image" content="">
+  <meta property="og:url" content="">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="">
+  <meta name="twitter:description" content="">
+  <meta name="twitter:image" content="">
+  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@600;700;800&display=swap">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <title></title>
+</head>
+<body>
+  <a href="#contenido-principal" class="skip-link">Saltar al contenido principal</a>
+
+  <header class="site-header" id="site-header" role="banner">
+    <div class="container header-inner">
+      <a href="#" class="logo" aria-label="Inicio">
+        <img src="" alt="Logo de Watts" class="logo__img" id="logo-img" width="120" height="40">
+      </a>
+      <nav class="main-nav" id="main-nav" role="navigation" aria-label="Navegación principal">
+        <button class="nav-toggle" id="nav-toggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="nav-menu">
+          <svg class="nav-toggle__icon" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true">
+            <path fill="currentColor" d="M3 6h18M3 12h18M3 18h18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+        </button>
+        <ul class="nav-menu" id="nav-menu" role="menubar">
+          <li class="nav-menu__item" role="none"><a href="#hero" class="nav-menu__link" role="menuitem">Inicio</a></li>
+          <li class="nav-menu__item" role="none"><a href="#about" class="nav-menu__link" role="menuitem">Sobre Watts</a></li>
+          <li class="nav-menu__item" role="none"><a href="#product" class="nav-menu__link" role="menuitem">Producto</a></li>
+          <li class="nav-menu__item" role="none"><a href="#benefits" class="nav-menu__link" role="menuitem">Beneficios</a></li>
+          <li class="nav-menu__item" role="none"><a href="#gallery" class="nav-menu__link" role="menuitem">Galería</a></li>
+          <li class="nav-menu__item" role="none"><a href="#contact" class="nav-menu__link" role="menuitem">Contacto</a></li>
+        </ul>
+      </nav>
+      <a href="#contact" class="btn btn--primary header-cta" id="header-cta">Contáctanos</a>
+    </div>
+  </header>
+
+  <main id="contenido-principal" role="main">
+    <section class="hero hero--scroll-sequence" id="hero" aria-labelledby="hero-title">
+      <div class="hero__sticky">
+        <div class="container hero__inner">
+          <div class="hero__content">
+            <span class="hero__eyebrow" id="hero-eyebrow"></span>
+            <h1 class="hero__title" id="hero-title"></h1>
+            <p class="hero__subtitle" id="hero-subtitle"></p>
+            <div class="hero__actions">
+              <a href="#product" class="btn btn--primary hero__cta-primary" id="hero-cta-primary"></a>
+              <a href="#about" class="btn btn--secondary hero__cta-secondary" id="hero-cta-secondary"></a>
+            </div>
+          </div>
+          <div class="hero__media" id="hero-media" aria-label="Animación del producto Watts Naranja">
+            <div class="hero__frame-container" id="hero-frame-container">
+              <img src="" alt="Botella de Watts Naranja" class="hero__frame" id="hero-frame" width="600" height="600">
+            </div>
+          </div>
+        </div>
+        <div class="hero__scroll-indicator" aria-hidden="true">
+          <span class="hero__scroll-text">Desplázate</span>
+          <div class="hero__scroll-track">
+            <div class="hero__scroll-progress" id="hero-scroll-progress"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--alt about" id="about" aria-labelledby="about-title">
+      <div class="container">
+        <div class="section__header">
+          <span class="section__eyebrow" id="about-eyebrow"></span>
+          <h2 class="section__title" id="about-title"></h2>
+        </div>
+        <div class="about__content" id="about-content"></div>
+      </div>
+    </section>
+
+    <section class="section product" id="product" aria-labelledby="product-title">
+      <div class="container">
+        <div class="section__header">
+          <span class="section__eyebrow" id="product-eyebrow"></span>
+          <h2 class="section__title" id="product-title"></h2>
+        </div>
+        <div class="product__content" id="product-content"></div>
+      </div>
+    </section>
+
+    <section class="section section--alt ingredients" id="ingredients" aria-labelledby="ingredients-title">
+      <div class="container">
+        <div class="section__header">
+          <span class="section__eyebrow" id="ingredients-eyebrow"></span>
+          <h2 class="section__title" id="ingredients-title"></h2>
+        </div>
+        <div class="ingredients__content" id="ingredients-content"></div>
+      </div>
+    </section>
+
+    <section class="section benefits" id="benefits" aria-labelledby="benefits-title">
+      <div class="container">
+        <div class="section__header">
+          <span class="section__eyebrow" id="benefits-eyebrow"></span>
+          <h2 class="section__title" id="benefits-title"></h2>
+        </div>
+        <div class="benefits__grid" id="benefits-grid"></div>
+      </div>
+    </section>
+
+    <section class="section section--alt gallery" id="gallery" aria-labelledby="gallery-title">
+      <div class="container">
+        <div class="section__header">
+          <span class="section__eyebrow" id="gallery-eyebrow"></span>
+          <h2 class="section__title" id="gallery-title"></h2>
+        </div>
+        <div class="gallery__grid" id="gallery-grid"></div>
+      </div>
+    </section>
+
+    <section class="section cta" id="cta" aria-labelledby="cta-title">
+      <div class="container">
+        <div class="cta__inner">
+          <h2 class="cta__title" id="cta-title"></h2>
+          <p class="cta__text" id="cta-text"></p>
+          <div class="cta__actions" id="cta-actions"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="contact" role="contentinfo">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <img src="" alt="Logo de Watts" class="footer__logo" id="footer-logo" width="120" height="40">
+          <p class="footer__tagline" id="footer-tagline"></p>
+        </div>
+        <div class="footer__contact">
+          <h3 class="footer__heading" id="footer-contact-heading"></h3>
+          <address class="footer__address" id="footer-address"></address>
+          <p class="footer__phone" id="footer-phone"></p>
+        </div>
+        <div class="footer__social">
+          <h3 class="footer__heading" id="footer-social-heading"></h3>
+          <ul class="social-list" id="footer-social-list"></ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p class="footer__copyright" id="footer-copyright"></p>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,19 @@
+{
+  "eyebrow": "Nuevo sabor",
+  "title": "Watts Naranja: el sabor que te refresca",
+  "subtitle": "Disfruta del auténtico sabor a naranja en cada sorbo. Una bebida refrescante, natural y llena de energía para acompañar tus mejores momentos.",
+  "primaryCta": {
+    "label": "Descubre más",
+    "href": "#product"
+  },
+  "secondaryCta": {
+    "label": "Encuéntranos",
+    "href": "#contact"
+  },
+  "frameSequence": {
+    "path": "framer/Orange_juice_bottle_spinning_spl…_202607272336_{index}.jpg",
+    "count": 80,
+    "padStart": 3,
+    "fallbackImage": "framer/Orange_juice_bottle_spinning_spl…_202607272336_000.jpg"
+  }
+}

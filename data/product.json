@@ -1,0 +1,12 @@
+{
+  "eyebrow": "El producto",
+  "title": "Watts Naranja",
+  "description": "Watts Naranja es la bebida refrescante perfecta para quienes buscan un sabor auténtico y natural. Elaborada con ingredientes seleccionados y el compromiso de calidad que caracteriza a Watt's S.A., cada envase conserva la frescura y el sabor cítrico que te acompaña en el desayuno, la once o cualquier momento del día.",
+  "features": [
+    "Sabor refrescante a naranja",
+    "Ideal para toda la familia",
+    "Disponible en diferentes presentaciones",
+    "Calidad Watt's garantizada"
+  ],
+  "sizes": ["250 ml", "1 L", "1.5 L"]
+}
